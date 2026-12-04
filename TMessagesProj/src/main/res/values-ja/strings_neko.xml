@@ -25,7 +25,7 @@
     <string name="TransparentStatusBar">完全に透明なステータスバーを使う</string>
     <string name="EnableResidentNotification">常駐通知を表示する</string>
     <string name="DisableResidentNotification">常駐通知を無効にする</string>
-    <string name="NekogramRunning">Momogram は実行中</string>
+    <string name="NekogramRunning">SapaGram は実行中</string>
     <string name="EventType">サイドバーアイコンの設定</string>
     <string name="ChristmasHat">クリスマスの帽子を毎日表示</string>
     <string name="ActionBarDecoration">タイトルバーの装飾</string>
@@ -251,7 +251,7 @@
     <string name="CopyPhotoSticker">画像/ステッカーをコピー</string>
     <string name="ChooseBestVideoQualityByDefault">自動的に最高の動画解像度を選ぶ</string>
     <string name="CrashDialogTitle">NekoX がクラッシュしちゃった！</string>
-    <string name="CrashDialogMomoTitle">Momogram がクラッシュしちゃった！</string>
+    <string name="CrashDialogMomoTitle">SapaGram がクラッシュしちゃった！</string>
     <string name="CrashDialogMessage">デバッグインフォをシェアするで開発者を手伝えしますか?</string>
     <string name="TriggerCrash">アプリをクラッシュする</string>
     <string name="MapMobileDataSaverToRoaming">データセーバーがオンの時にローミング設定を使用する</string>

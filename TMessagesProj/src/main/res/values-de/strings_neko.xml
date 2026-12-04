@@ -24,7 +24,7 @@
     <string name="TransparentStatusBar">Transparente Statusleiste</string>
     <string name="EnableResidentNotification">Ständig bleibende Benachrichtigung anzeigen</string>
     <string name="DisableResidentNotification">Ständig bleibende Benachrichtigung deaktivieren</string>
-    <string name="NekogramRunning">Momogram läuft</string>
+    <string name="NekogramRunning">SapaGram läuft</string>
     <string name="EventType">Seitenleistensymbole einstellen</string>
     <string name="ChristmasHat">Weihnachtsmütze jeden Tag anzeigen</string>
     <string name="ActionBarDecoration">Titelleiste dekorieren</string>
@@ -251,7 +251,7 @@
     <string name="AutoSendAfterSlowModeHint">Planen der Aussendung nach dem Langsamer-Modus-Timer</string>
     <string name="AutoSendAfterSlowModeIgnoredHint">Eine Nachricht befindet sich in der Warteschlange. Ignoriert.</string>
     <string name="ReplyAsQuoteByDefault">Standardmäßig als Zitat antworten</string>
-    <string name="CrashDialogMomoTitle">Momogram ist abgestürzt!</string>
+    <string name="CrashDialogMomoTitle">SapaGram ist abgestürzt!</string>
     <string name="LingvaInstanceNotConfigured">Die Lingva Instanz ist nicht konfiguriert, es sind keine Übersetzungen verfügbar.</string>
     <string name="ProviderLingva">Lingva Translate</string>
     <string name="SearchBlacklistRevert">Von der Blockierliste entfernen</string>

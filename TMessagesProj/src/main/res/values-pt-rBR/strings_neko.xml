@@ -24,7 +24,7 @@
     <string name="TransparentStatusBar">Barra de status transparente</string>
     <string name="EnableResidentNotification">Exibir notificação persistente</string>
     <string name="DisableResidentNotification">Desativar notificação persistente</string>
-    <string name="NekogramRunning">Momogram está em execução</string>
+    <string name="NekogramRunning">SapaGram está em execução</string>
     <string name="EventType">Pacote de ícones da barra lateral</string>
     <string name="ChristmasHat">Mostrar chapéu de Papai Noel todos os dias</string>
     <string name="ActionBarDecoration">Decoração da barra de título</string>
@@ -268,7 +268,7 @@
     <string name="CopyPhotoSticker">Copiar Foto/Sticker</string>
     <string name="HideUnreadCounterOnFolderTabs">Ocultar contador de não lidos nas abas de pastas</string>
     <string name="CrashDialogMessage">Ajude o desenvolvedor a resolver esse problema compartilhando informações relacionadas?</string>
-    <string name="CrashDialogMomoTitle">Momogram falhou (fechou inesperadamente)!</string>
+    <string name="CrashDialogMomoTitle">SapaGram falhou (fechou inesperadamente)!</string>
     <string name="TriggerCrash">Desencadear falha</string>
     <string name="CopySticker">Copiar Sticker</string>
     <string name="MapMobileDataSaverToRoaming">Usar predefinição de roaming quando a economia de dados estiver ativada</string>

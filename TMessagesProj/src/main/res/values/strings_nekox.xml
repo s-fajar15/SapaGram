@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="NekoX" translatable="false">Nekogram X</string>
-    <string name="Momogram" translatable="false">Momogram</string>
+    <string name="SapaGram" translatable="false">SapaGram</string>
     <string name="AppNameShort" translatable="false">NekoX</string>
     <string name="Locked">Locked</string>
     <string name="AccDescrChatAttachEnterMenu">Chat input menu</string>
@@ -244,7 +244,7 @@
     <string name="PositionLeft">Left</string>
     <string name="PositionRight">Right</string>
     <string name="RecentChatFolderSize">Recently opened chats size</string>
-    <string name="CustomStatusInfo">This is a custom status. Join the Momogram chat to request one!</string>
+    <string name="CustomStatusInfo">This is a custom status. Join the SapaGram chat to request one!</string>
     <string name="MemLeak">MemLeak</string>
     <string name="MemLeakInfo">OMG! It\'s leaking! (current RAM usage: %1$.2f MB) Restart the app?\n\nNote. You can disable this reminder in general settings.</string>
     <string name="CheckMemLeak">Prompt to restart app when it uses more memory than it should</string>

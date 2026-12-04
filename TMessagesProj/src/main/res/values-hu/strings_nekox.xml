@@ -193,7 +193,7 @@
     <string name="UseCamera2API">Camera 2 API használata</string>
     <string name="ShowPhoneNumTemp">Telefonszám kapcs.</string>
     <string name="MuteBlockedFromGroup">Csevegő csoport értesítés némítása, ha blokkolt felhasználótól érkezik</string>
-    <string name="CustomStatusInfo">Ez egy egyedi státusz. Csatlakozzon a Momogram csevegéshez egy saját igényléséhez!</string>
+    <string name="CustomStatusInfo">Ez egy egyedi státusz. Csatlakozzon a SapaGram csevegéshez egy saját igényléséhez!</string>
     <string name="MemLeakInfo">ÚRISTEN! Telítődik! (jelenlegi RAM használat: %1$.2f MB) Újraindítja az appot?\n\nFigyelem: Ne kapcsolja ki ezt az értesítőt az általános beállításokban.</string>
     <string name="AutoRestartOnLeakInfo">Megjegyzés: Csak akkor érvényes, ha nincs aktív fel- vagy letöltés</string>
     <string name="ResetSettingsDesc">Beállítások visszaállítása (kivétel az API kulcsok és egyedi álnevek)?\nNem teheti meg, mielőtt le nem menti a beállításokat előtte!</string>

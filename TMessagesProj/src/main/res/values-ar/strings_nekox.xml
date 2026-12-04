@@ -289,7 +289,7 @@
     <string name="PositionLeft">يسار</string>
     <string name="PositionRight">يمين</string>
     <string name="RecentChatFolderSize">حجم الدردشات المفتوحة مؤخرًا</string>
-    <string name="CustomStatusInfo">هذه حالة مخصصة. انضم إلى دردشة Momogram لطلب واحدة!</string>
+    <string name="CustomStatusInfo">هذه حالة مخصصة. انضم إلى دردشة SapaGram لطلب واحدة!</string>
     <string name="MemLeak">تسرب الذاكرة</string>
     <string name="MemLeakInfo">يا إلهي! هناك تسريب! (استخدام الذاكرة الحالي: %1$.2f ميغابايت) هل تريد إعادة تشغيل التطبيق؟\n\nملاحظة: يمكنك تعطيل هذا التذكير في الإعدادات العامة.</string>
     <string name="CheckMemLeak">مطالبة بإعادة تشغيل التطبيق عندما يستخدم ذاكرة أكثر من اللازم</string>

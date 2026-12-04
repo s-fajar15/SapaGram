@@ -24,7 +24,7 @@
     <string name="TransparentStatusBar">Прозрачная полоска статуса</string>
     <string name="EnableResidentNotification">Отображать постоянное уведомление</string>
     <string name="DisableResidentNotification">Скрыть постоянное уведомление</string>
-    <string name="NekogramRunning">Momogram запущен</string>
+    <string name="NekogramRunning">SapaGram запущен</string>
     <string name="EventType">Набор значков бокового меню</string>
     <string name="ChristmasHat">Рождественский колпак в заголовке</string>
     <string name="ActionBarDecoration">Оформление заголовка</string>
@@ -267,7 +267,7 @@
     <string name="HideUnreadCounterOnFolderTabs">Скрыть счётчик непрочит. сообщ. на вкладках папок</string>
     <string name="ChooseBestVideoQualityByDefault">Выбирать наилучшее качество видео</string>
     <string name="CrashDialogTitle">NekoX вылетел!</string>
-    <string name="CrashDialogMomoTitle">Momogram вылетел!</string>
+    <string name="CrashDialogMomoTitle">SapaGram вылетел!</string>
     <string name="CrashDialogMessage">Поможете разработчику решить эту проблему, поделившись соответствующей информацией?</string>
     <string name="TriggerCrash">Вызвать сбой</string>
     <string name="MapMobileDataSaverToRoaming">Настройки роуминга при включённой экономии трафика</string>

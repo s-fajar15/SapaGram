@@ -1688,9 +1688,9 @@ public class Theme {
             if (isDark != UNKNOWN) {
                 return isDark == DARK;
             }
-            if ("Dark Blue".equals(name) || "Night".equals(name)) {
+            if ("Dark Blue".equals(name) || "Night".equals(name) || "SapaGram Gelap".equals(name)) {
                 isDark = DARK;
-            } else if ("Blue".equals(name) || "Arctic Blue".equals(name) || "Day".equals(name)) {
+            } else if ("Blue".equals(name) || "Arctic Blue".equals(name) || "Day".equals(name) || "SapaGram".equals(name)) {
                 isDark = LIGHT;
             }
             if (isDark == UNKNOWN && pathToFile != null) {
@@ -4052,6 +4052,26 @@ public class Theme {
         sortAccents(themeInfo);
         themes.add(themeInfo);
         themesDict.put("Dark Blue", currentNightTheme = themeInfo);
+
+        themeInfo = new ThemeInfo();
+        themeInfo.name = "SapaGram Gelap";
+        themeInfo.assetName = "sapagram_dark.attheme";
+        themeInfo.previewBackgroundColor = 0xff0D1714;
+        themeInfo.previewInColor = 0xff1E322B;
+        themeInfo.previewOutColor = 0xff4FE3C1;
+        themeInfo.sortIndex = 1;
+        themes.add(themeInfo);
+        themesDict.put("SapaGram Gelap", currentNightTheme = themeInfo);
+
+        themeInfo = new ThemeInfo();
+        themeInfo.name = "SapaGram";
+        themeInfo.assetName = "sapagram_light.attheme";
+        themeInfo.previewBackgroundColor = 0xffEDF0F5;
+        themeInfo.previewInColor = 0xffFFFFFF;
+        themeInfo.previewOutColor = 0xff0A7F6E;
+        themeInfo.sortIndex = 0;
+        themes.add(currentDayTheme = defaultTheme = themeInfo);
+        themesDict.put("SapaGram", themeInfo);
 
         themeInfo = new ThemeInfo();
         themeInfo.name = "Arctic Blue";

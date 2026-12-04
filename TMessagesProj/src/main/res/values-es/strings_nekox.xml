@@ -245,7 +245,7 @@
     <string name="ResetSettingsDesc">Restablecer ajustes (excepto claves API y alias personalizado)?\n¡No podrás deshacer esta acción a menos que hayas respaldado los ajustes primero!</string>
     <string name="MemLeakInfo">¡OMG! ¡Hay fuga de memoria! (uso actual de RAM: %1$.2f MB) ¿Reiniciar la app?\n\nNota: Puedes desactivar este recordatorio en configuración general.</string>
     <string name="ResetSettings">Restablecer ajustes</string>
-    <string name="CustomStatusInfo">Este es un estado personalizado. ¡Únete al chat de Momogram para solicitar uno!</string>
+    <string name="CustomStatusInfo">Este es un estado personalizado. ¡Únete al chat de SapaGram para solicitar uno!</string>
     <string name="WhisperModelInUse">Modelo Whisper local está en uso, ignorando.</string>
     <string name="BannedForChats">Baneaste a %1$s en %2$d chat(s)</string>
     <string name="BanForAllModeratingChats">¿Banear a este usuario de los chats que moderas?</string>

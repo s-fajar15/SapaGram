@@ -240,7 +240,7 @@
     <string name="PositionLeft">Слева</string>
     <string name="PositionRight">Справа</string>
     <string name="RecentChatFolderSize">Размер недавно открытых чатов</string>
-    <string name="CustomStatusInfo">Это особый статус. Присоединяйтесь к чату Momogram, чтобы получить его!</string>
+    <string name="CustomStatusInfo">Это особый статус. Присоединяйтесь к чату SapaGram, чтобы получить его!</string>
     <string name="MemLeak">Утечка памяти</string>
     <string name="MemLeakInfo">О боже! Происходит утечка памяти! (текущее использование ОЗУ: %1$.2f МБ) Перезапустить приложение?\n\nПримечание. Это напоминание можно отключить в общих настройках.</string>
     <string name="CheckMemLeak">Показывать запрос на перезапуск приложения, если оно использует больше памяти, чем должно</string>

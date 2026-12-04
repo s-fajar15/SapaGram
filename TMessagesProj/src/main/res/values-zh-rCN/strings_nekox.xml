@@ -240,7 +240,7 @@
     <string name="PositionLeft">左侧</string>
     <string name="PositionRight">右侧</string>
     <string name="RecentChatFolderSize">最近打开的对话数量上限</string>
-    <string name="CustomStatusInfo">这是一个自定义状态。加入 Momogram 聊天来申请一个吧！</string>
+    <string name="CustomStatusInfo">这是一个自定义状态。加入 SapaGram 聊天来申请一个吧！</string>
     <string name="MemLeak">内存泄漏</string>
     <string name="MemLeakInfo">检测到内存泄露达%1$.2fMB，是否重启应用？\n\n注：您可以在【通用设置】中关闭此提醒</string>
     <string name="CheckMemLeak">当应用占用内存异常时提示重启</string>

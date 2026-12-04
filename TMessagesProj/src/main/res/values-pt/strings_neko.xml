@@ -83,7 +83,7 @@
     <string name="ActionBarDecoration">Decoração da barra de título</string>
     <string name="ChristmasHat">Mostrar chapéu de papai noel todos os dias</string>
     <string name="EventType">Pacote de ícones da barra lateral</string>
-    <string name="NekogramRunning">Momogram está em execução</string>
+    <string name="NekogramRunning">SapaGram está em execução</string>
     <string name="DisableResidentNotification">Desativar notificação persistente</string>
     <string name="EnableResidentNotification">Exibir notificação persistente</string>
     <string name="TransparentStatusBar">Barra de status transparente</string>
@@ -272,7 +272,7 @@
     <string name="HideUnreadCounterOnFolderTabs">Ocultar contador de não lidos nas abas de pastas</string>
     <string name="ChooseBestVideoQualityByDefault">Escolher a melhor qualidade de vídeo por padrão</string>
     <string name="CrashDialogTitle">NekoX parou inesperadamente!</string>
-    <string name="CrashDialogMomoTitle">Momogram parou inesperadamente!</string>
+    <string name="CrashDialogMomoTitle">SapaGram parou inesperadamente!</string>
     <string name="CrashDialogMessage">Ajude o desenvolvedor a resolver esse problema compartilhando informações relacionadas?</string>
     <string name="MapMobileDataSaverToRoamingNote">Funciona apenas no Android 9 ou versões mais recentes</string>
     <string name="ChatNameOverrideDesc">Usar a substituição de nome no menu do perfil do chat</string>

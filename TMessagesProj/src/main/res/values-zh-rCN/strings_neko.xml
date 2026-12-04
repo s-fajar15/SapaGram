@@ -29,7 +29,7 @@
     <string name="TransparentStatusBar">使用完全透明的状态栏</string>
     <string name="EnableResidentNotification">请让猫咪住在通知栏里吧</string>
     <string name="DisableResidentNotification">果然通知栏还是太挤了</string>
-    <string name="NekogramRunning">Momogram正在运行</string>
+    <string name="NekogramRunning">SapaGram正在运行</string>
     <string name="EventType">抽屉图标集</string>
     <string name="ChristmasHat">始终显示圣诞帽</string>
     <string name="ActionBarDecoration">标题栏装饰</string>
@@ -264,7 +264,7 @@
     <string name="CopyPhotoSticker">复制图像贴纸</string>
     <string name="ChooseBestVideoQualityByDefault">默认使用最高画质预览视频</string>
     <string name="CrashDialogTitle">NekoX 崩溃了！</string>
-    <string name="CrashDialogMomoTitle">Momogram 崩溃了！</string>
+    <string name="CrashDialogMomoTitle">SapaGram 崩溃了！</string>
     <string name="CrashDialogMessage">是否分享错误日志便于开发者解决问题?</string>
     <string name="TriggerCrash">手动触发闪退</string>
     <string name="MapMobileDataSaverToRoaming">在启用省流模式时使用漫游设置</string>

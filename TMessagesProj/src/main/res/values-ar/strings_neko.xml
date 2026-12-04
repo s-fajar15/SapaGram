@@ -268,7 +268,7 @@
     <string name="HideUnreadCounterOnFolderTabs">إخفاء عداد الرسائل غير المقروءة في تبويبات المجلدات</string>
     <string name="ChooseBestVideoQualityByDefault">اختيار أفضل جودة فيديو بشكل افتراضي</string>
     <string name="CrashDialogTitle">‌NekoX تعطل!</string>
-    <string name="CrashDialogMomoTitle">Momogram تعطل!</string>
+    <string name="CrashDialogMomoTitle">SapaGram تعطل!</string>
     <string name="CrashDialogMessage">مساعدة المطوّر في حل هذه المشكلة عبر مشاركة معلومات ذات صلة؟</string>
     <string name="TriggerCrash">إجبار التطبيق على التعطل</string>
     <string name="MapMobileDataSaverToRoaming">استخدام إعداد التجوال المسبق عندما يكون وضع توفير البيانات مفعّلًا</string>

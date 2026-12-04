@@ -23,7 +23,7 @@
     <string name="TransparentStatusBar">Átlátszó állapotsáv</string>
     <string name="EnableResidentNotification">Állandó értesítő megjelenítése</string>
     <string name="DisableResidentNotification">Állandó értesítő kikapcsolása</string>
-    <string name="NekogramRunning">A Momogram jelenleg fut</string>
+    <string name="NekogramRunning">A SapaGram jelenleg fut</string>
     <string name="EventType">Oldalsáv ikon készlet</string>
     <string name="ChristmasHat">Mikulás sapka megjelenítése minden nap</string>
     <string name="ActionBarDecoration">Címsor díszítés</string>
@@ -267,7 +267,7 @@
     <string name="HideUnreadCounterOnFolderTabs">olvasatlan számoló elrejtése a mappa füleken</string>
     <string name="ChooseBestVideoQualityByDefault">Alapból a legjobb videó minőség választása</string>
     <string name="CrashDialogTitle">A NekoX összeomlott!</string>
-    <string name="CrashDialogMomoTitle">A Momogram összeomlott!</string>
+    <string name="CrashDialogMomoTitle">A SapaGram összeomlott!</string>
     <string name="CrashDialogMessage">Akar segíteni a fejlesztőknek a probléma megoldásán azáltal, hogy megosztja a kapcsolatos infókat?</string>
     <string name="TriggerCrash">Összeomlás kioldó</string>
     <string name="MapMobileDataSaverToRoaming">Roaming beállítások használata az adatcsökkentőnél</string>

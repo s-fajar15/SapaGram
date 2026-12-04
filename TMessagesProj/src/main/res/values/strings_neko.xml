@@ -28,7 +28,7 @@
     <string name="TransparentStatusBar">Transparent status bar</string>
     <string name="EnableResidentNotification">Show a resident notification</string>
     <string name="DisableResidentNotification">Disable resident notification</string>
-    <string name="NekogramRunning">Momogram is running</string>
+    <string name="NekogramRunning">SapaGram is running</string>
     <string name="EventType">Sidebar icon set</string>
     <string name="ChristmasHat">Show santa hat every day</string>
     <string name="ActionBarDecoration">Title bar decoration</string>
@@ -268,7 +268,7 @@
     <string name="HideUnreadCounterOnFolderTabs">Hide unread counter on folder tabs</string>
     <string name="ChooseBestVideoQualityByDefault">Choose best video quality by default</string>
     <string name="CrashDialogTitle">NekoX crashed!</string>
-    <string name="CrashDialogMomoTitle">Momogram crashed!</string>
+    <string name="CrashDialogMomoTitle">SapaGram crashed!</string>
     <string name="CrashDialogMessage">Help the developer solve this problem by sharing related info?</string>
     <string name="TriggerCrash">Trigger crash</string>
     <string name="MapMobileDataSaverToRoaming">Use roaming preset when data saver is on</string>

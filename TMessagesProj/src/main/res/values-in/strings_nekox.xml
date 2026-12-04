@@ -240,7 +240,7 @@
     <string name="PositionLeft">Kiri</string>
     <string name="PositionRight">Kanan</string>
     <string name="RecentChatFolderSize">Ukuran obrolan yang baru saja dibuka</string>
-    <string name="CustomStatusInfo">Ini adalah status khusus. Bergabunglah dengan obrolan Momogram untuk memintanya!</string>
+    <string name="CustomStatusInfo">Ini adalah status khusus. Bergabunglah dengan obrolan SapaGram untuk memintanya!</string>
     <string name="MemLeak">Kebocoran Memori</string>
     <string name="MemLeakInfo">OMG! Aplikasi ini bermasalah! (penggunaan RAM saat ini: %1$.2f MB) Mulai ulang aplikasi?\n\nCatatan. Anda dapat menonaktifkan pengingat ini di pengaturan umum.</string>
     <string name="CheckMemLeak">Meminta untuk memulai ulang aplikasi ketika menggunakan lebih banyak memori dari yang seharusnya</string>

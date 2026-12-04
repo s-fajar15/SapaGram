@@ -24,7 +24,7 @@
     <string name="TransparentStatusBar">Bilah status transparan</string>
     <string name="EnableResidentNotification">Menampilkan pemberitahuan lainnya</string>
     <string name="DisableResidentNotification">Sembunyikan pemberitahuan lainnya</string>
-    <string name="NekogramRunning">Momogram sedang berjalan</string>
+    <string name="NekogramRunning">SapaGram sedang berjalan</string>
     <string name="EventType">Kumpulan ikon bilah sisi</string>
     <string name="ChristmasHat">Tampilkan topi natal setiap hari</string>
     <string name="ActionBarDecoration">Hiasan bilah judul</string>
@@ -284,7 +284,7 @@
     <string name="ProfileMenu">Menu profil</string>
     <string name="DataCleared">Data dihapus</string>
     <string name="MomoSettings">Pengaturan Momo</string>
-    <string name="CrashDialogMomoTitle">Momogram Eror!</string>
+    <string name="CrashDialogMomoTitle">SapaGram Eror!</string>
     <string name="SmallerEmojisInChooser">Emoji yang lebih kecil di pemilih</string>
     <string name="ChatNameOverride">Ganti nama obrolan</string>
     <string name="NameAsTitleText">Gunakan nama sebagai teks judul</string>
